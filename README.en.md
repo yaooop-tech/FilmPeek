@@ -1,0 +1,75 @@
+<p align="center"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/icon-Dark.png">
+    <img src="docs/images/icon-Default.png" width="86" alt="FilmPeek glass clapperboard and rating star">
+  </picture></p>
+<h1 align="center">FilmPeek · 影分快查</h1>
+<p align="center"><strong>Check movie and TV ratings without leaving what you’re reading.</strong></p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> · <b>English</b> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/latest">Download source</a> ·
+  <a href="docs/GUIDE.md">Setup & troubleshooting</a> · <a href="docs/PRIVACY.md">Privacy</a>
+</p>
+
+FilmPeek is a small native macOS utility for looking up a film or TV series from selected text or a global shortcut. See the original title, year, runtime, genre and four ratings together. Click anywhere on a matched row to open that title on the source site.
+
+<table>
+  <tr><td align="center" width="50%"><strong>1. Search　2. Pick the right version</strong></td>
+  <td align="center" width="50%"><strong>3. Compare and open a source</strong></td></tr>
+  <tr><td align="center" valign="middle">
+    <img src="docs/images/search.png" width="224" alt="Search with settings button"><br><br>
+    <img src="docs/images/choose.png" width="224" alt="Disambiguation by year and type">
+  </td><td align="center" valign="middle">
+    <img src="docs/images/ratings.png" width="224" alt="The four-source scorecard">
+  </td></tr>
+</table>
+
+<sub>Native UI screenshots with a fictional title and illustrative scores. The app interface is currently in Simplified Chinese. Both guides describe the same build.</sub>
+
+## Build and install
+
+This is a **source release** for macOS 14+ with recent Apple Command Line Tools or Xcode. No API key is required. The basic build supports the global shortcut and macOS Services without a developer identity.
+
+1. If you don't already have the tools, run `xcode-select --install` in Terminal and finish Apple's installer.
+2. In a directory without an existing FilmPeek-0.7.0 folder, run the following. The script builds locally, installs to Applications, and opens 影分快查.
+
+```sh
+git clone --depth 1 --branch v0.7.0 https://github.com/yaooop-tech/FilmPeek.git FilmPeek-0.7.0 &&
+cd FilmPeek-0.7.0 &&
+bash script/build_and_run.sh --install
+```
+
+Alternatively, [download and extract the source ZIP](https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip). Type `cd ` in Terminal, drag the extracted folder into the window, press Return and run `bash script/build_and_run.sh --install`. You do not need to turn off Gatekeeper.
+
+> **Safari’s top-level menu is optional.** The script bundles a Safari extension when it finds a usable Apple Development signing identity. Open the gear → 查询 → 打开 Safari 扩展设置, then enable 影分快查 in Safari. Without that extension, select a title and use the macOS Services menu → 查看影视评分 wherever text services are supported. [Build options and help](docs/GUIDE.md)
+
+## Use FilmPeek
+
+| Action | How |
+| --- | --- |
+| Search from any app | Hold **Control + Option** together, then release both. Enter a title and press Return. No third key is needed. |
+| Pick a version | Search for `三体`, then use ↑ or ↓ and Return or click a row. Try `三体 (2023)` to specify a year. |
+| Match across languages | Try `危笑 Smile`, `不够善良的我们`, or `Blade Runner 2049`. Simplified and Traditional Chinese, original titles and mixed selections are supported. |
+| Open a source | Click a matched row. The Douban detail window can be moved, resized and closed independently. Disable auto-open in 查询 if you only need scores. |
+| Refresh or switch | Right-click the title. Right-click a rating for available reading options. Hover for status and scope. |
+| Dismiss | Press Esc or click outside. Close the separate Douban window when you finish reading. |
+| Reopen settings | Click the gear, press Command + comma in FilmPeek, or right-click the title → 设置. Reopen 影分快查 from Applications if the icon is hidden. |
+
+### What the numbers mean
+
+IMDb and Douban use 10-point audience ratings. Rotten Tomatoes® shows the percentage of positive critic reviews. Metacritic shows the critics’ Metascore out of 100. The app preserves each scale. A dash means no reliable score is available yet. A matched link can still be opened. Hover over IMDb to check for a series-wide score on a season. Availability depends on regional access, verification, site changes and catalog coverage.
+
+## Settings and background behavior
+
+<p align="center"><img src="docs/images/settings.png" width="490" alt="General settings and shortcut preferences"></p>
+
+- **通用 · General.** 显示菜单栏图标 restores the icon. 登录时启动 enables launch at login. Both are off by default. Click the shortcut to record a combination including Control or Command. Modifier-only shortcuts require two or more modifiers.
+- **查询 · Lookup.** Configure the Safari entry, macOS Services, automatic Douban details and webpage fallback.
+- **数据与隐私 · Data & privacy.** Update the IMDb index, clear the local lookup cache or manage an optional MDBList key in Keychain. Titles are sent to external catalogs. [Network and storage details](docs/PRIVACY.md)
+- **Standby.** With a hidden icon and a working global shortcut, close every window and wait about five seconds. FilmPeek releases the UI and web processes, leaving one event-driven process. A minimized page is still open. Quitting stops the shortcut.
+
+## Project
+
+The app is intended for personal, non-commercial lookup. The original code uses the [MIT license](LICENSE). Logos, trademarks, datasets and access to third-party services have separate conditions. See [third-party notices](THIRD_PARTY_NOTICES.md) and [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing). Information courtesy of IMDb (https://www.imdb.com). Used with permission.
+
+[Installation, updates and removal](docs/GUIDE.md) · [Report an issue](https://github.com/yaooop-tech/FilmPeek/issues/new/choose) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)

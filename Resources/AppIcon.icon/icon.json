@@ -1,0 +1,113 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.67843,0.98824,0.98824,1.00000",
+      "extended-srgb:0.72157,0.73725,1.00000,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "Star.svg",
+          "name": "Star",
+          "fill": {
+            "linear-gradient": [
+              "extended-srgb:1.00000,0.99608,0.96078,1.00000",
+              "extended-srgb:1.00000,0.87059,0.48235,1.00000"
+            ]
+          }
+        }
+      ],
+      "name": "Rating",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.62
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.23
+      }
+    },
+    {
+      "layers": [
+        {
+          "image-name": "Stripes.svg",
+          "name": "Stripes",
+          "fill": {
+            "linear-gradient": [
+              "extended-srgb:0.96078,1.00000,1.00000,1.00000",
+              "extended-srgb:1.00000,0.99216,0.98824,1.00000"
+            ]
+          }
+        },
+        {
+          "image-name": "Arm.svg",
+          "name": "Arm"
+        }
+      ],
+      "name": "Clapper",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.64
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.54
+      }
+    },
+    {
+      "layers": [
+        {
+          "image-name": "Hatch.svg",
+          "name": "Hatch"
+        },
+        {
+          "image-name": "Edge.svg",
+          "name": "Edge"
+        }
+      ],
+      "name": "Hinge",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.37
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.68
+      }
+    },
+    {
+      "layers": [
+        {
+          "image-name": "Board.svg",
+          "name": "Board"
+        }
+      ],
+      "name": "Slate",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.59
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.68
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

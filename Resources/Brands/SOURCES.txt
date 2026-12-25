@@ -1,0 +1,31 @@
+Official assets, retrieved 2026-11-12. Logos remain the property of their owners.
+The four PNGs are for source identification in the application. All rights in
+third-party logos and marks remain with the respective owners. The software
+license does not grant trademark or artwork rights. No affiliation is implied.
+See THIRD_PARTY_NOTICES.md in the repository for links and use conditions.
+
+IMDb
+https://brand.imdb.com/
+https://m.media-amazon.com/images/G/01/IMDb/brand/guidelines/imdb/IMDb_BrandToolkit_061925.zip
+IMDb/IMDb PNG/IMDb_PrimaryLogo_Gold.png, official transparent gold wordmark.
+Resized to 360 px wide without recoloring or adding a background.
+Score accent: #F5C518.
+
+Douban
+https://apps.apple.com/cn/app/id907002334
+https://itunes.apple.com/lookup?id=907002334&country=cn
+https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/00/c2/ff00c262-e329-9a4b-861f-00ae52329f20/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+Official iPhone app artwork, version 7.137.1 released 2026-11-10.
+Converted to PNG, resized to 128 px. Presented as a rounded app icon, preserving official colors.
+Score accent: #36CE56.
+
+Rotten Tomatoes
+https://www.rottentomatoes.com/
+https://www.rottentomatoes.com/assets/pizza-pie/images/rottentomatoes_logo_40.336d6fe66ff.png
+Official transparent red wordmark, resized to 268 px wide without recoloring.
+Score accent: #FF5B42.
+
+Metacritic
+https://www.metacritic.com/a/img/favicon.svg
+Official SVG favicon, rasterized without an added background; original SVG retained.
+Score accent: #FFCC33.

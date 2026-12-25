@@ -1,0 +1,42 @@
+name: macOS
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test and package on ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Validate metadata and extension
+        run: |
+          plutil -lint Resources/Info.plist SafariExtension/Info.plist SafariExtension/Extension.entitlements
+          node --check SafariExtension/background.js
+          xcrun swiftc -application-extension -typecheck SafariExtension/SafariExtensionHandler.swift
+      - name: Run offline tests
+        run: swift test --scratch-path work/build
+      - name: Build without an Apple development identity
+        env:
+          FILMPEEK_SIGN_IDENTITY: "-"
+        run: |
+          ./script/build_and_run.sh --build-only
+          app="outputs/影分快查.app"
+          test -x "$app/Contents/MacOS/FilmPeek"
+          test ! -e "$app/Contents/PlugIns"
+          for site in imdb douban tomatoes metacritic; do
+            test -s "$app/Contents/Resources/Brands/$site.png"
+          done
+          codesign --verify --deep --strict "$app"
