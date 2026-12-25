@@ -1,30 +1,30 @@
-<p align="center"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/icon-Dark.png">
-    <img src="docs/images/icon-Default.png" width="86" alt="FilmPeek glass clapperboard and rating star">
-  </picture></p>
-<h1 align="center">FilmPeek · 影分快查</h1>
-<p align="center"><strong>Check movie and TV ratings without leaving what you’re reading.</strong></p>
-
 <p align="center">
-  <a href="README.md">简体中文</a> · <b>English</b> ·
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/latest">Download source</a> ·
-  <a href="docs/GUIDE.md">Setup & troubleshooting</a> · <a href="docs/PRIVACY.md">Privacy</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/icon-Dark.png">
+    <img src="docs/images/icon-Default.png" width="60" alt="">
+  </picture>
 </p>
 
-FilmPeek is a small native macOS utility for looking up a film or TV series from selected text or a global shortcut. See the original title, year, runtime, genre and four ratings together. Click anywhere on a matched row to open that title on the source site.
+<h1 align="center">FilmPeek · 影分快查</h1>
+<p align="center"><strong>Select a movie or TV title on your Mac. Right-click to compare four ratings.</strong></p>
 
-<table>
-  <tr><td align="center" width="50%"><strong>1. Search　2. Pick the right version</strong></td>
-  <td align="center" width="50%"><strong>3. Compare and open a source</strong></td></tr>
-  <tr><td align="center" valign="middle">
-    <img src="docs/images/search.png" width="224" alt="Search with settings button"><br><br>
-    <img src="docs/images/choose.png" width="224" alt="Disambiguation by year and type">
-  </td><td align="center" valign="middle">
-    <img src="docs/images/ratings.png" width="224" alt="The four-source scorecard">
-  </td></tr>
-</table>
+<p align="center">
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">
+    <img src="docs/images/filmpeek-demo.webp" width="656" alt="The cursor selects 盗梦空间 (Inception) in a post on X and chooses 影分快查. FilmPeek shows IMDb, Douban, Rotten Tomatoes and Metacritic scores. Clicking the Douban row opens the film page.">
+  </a>
+  <br><sub>12-second simulation with a fictional post on X, real lookup results and shorter wait times.</sub>
+</p>
 
-<sub>Native UI screenshots with a fictional title and illustrative scores. The app interface is currently in Simplified Chinese. Both guides describe the same build.</sub>
+<p align="center">
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">Download HD demo · MP4 · 60 fps</a> ·
+  <a href="#build-and-install">Install</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip">Download source</a> ·
+  <a href="README.md">简体中文</a>
+</p>
+
+In the demo, the cursor selects 盗梦空间 (*Inception*) in a post on X and opens FilmPeek from Safari’s context menu. Clicking anywhere on the Douban row opens the film page. The menu shown requires the signed Safari extension. To open details only on click, turn off the automatic Douban window in 查询.
+
+**From any app**, press Control and Option together, release both, type a movie or TV title and press Return. The interface is in Simplified Chinese. [Setup and troubleshooting](docs/GUIDE.md) · [Privacy](docs/PRIVACY.md)
 
 ## Build and install
 
@@ -54,6 +54,24 @@ Alternatively, [download and extract the source ZIP](https://github.com/yaooop-t
 | Refresh or switch | Right-click the title. Right-click a rating for available reading options. Hover for status and scope. |
 | Dismiss | Press Esc or click outside. Close the separate Douban window when you finish reading. |
 | Reopen settings | Click the gear, press Command + comma in FilmPeek, or right-click the title → 设置. Reopen 影分快查 from Applications if the icon is hidden. |
+
+<details>
+<summary>See screenshots of search, title selection and the scorecard</summary>
+
+<table>
+  <tr><td align="center" width="50%"><strong>1. Search　2. Pick the right version</strong></td>
+  <td align="center" width="50%"><strong>3. Compare and open a source</strong></td></tr>
+  <tr><td align="center" valign="middle">
+    <img src="docs/images/search.png" width="224" alt="Search with settings button"><br><br>
+    <img src="docs/images/choose.png" width="224" alt="Disambiguation by year and type">
+  </td><td align="center" valign="middle">
+    <img src="docs/images/ratings.png" width="224" alt="The four-source scorecard">
+  </td></tr>
+</table>
+
+<sub>These app screenshots use a fictional title and illustrative scores.</sub>
+
+</details>
 
 ### What the numbers mean
 

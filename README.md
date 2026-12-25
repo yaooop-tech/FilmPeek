@@ -1,45 +1,30 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/icon-Dark.png">
-    <img src="docs/images/icon-Default.png" width="86" alt="影分快查的玻璃场记板和评分星">
+    <img src="docs/images/icon-Default.png" width="60" alt="">
   </picture>
 </p>
 
 <h1 align="center">FilmPeek · 影分快查</h1>
-
-<p align="center"><strong>选中一个片名，在 Mac 上同时看四站评分。</strong><br>
-A native macOS shortcut for movie and TV ratings.</p>
+<p align="center"><strong>在 Mac 上选中电影或剧集名称，右键查看四站评分。</strong></p>
 
 <p align="center">
-  <b>简体中文</b> · <a href="README.en.md">English</a> ·
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/latest">下载源码</a> ·
-  <a href="docs/GUIDE.md">安装与排错</a> · <a href="docs/PRIVACY.md">隐私</a>
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">
+    <img src="docs/images/filmpeek-demo.webp" width="656" alt="在 X 的帖子里选中「盗梦空间」，右键点「影分快查」，对照 IMDb、豆瓣、烂番茄和 Metacritic 的评分，再点豆瓣一行打开影片页。">
+  </a>
+  <br><sub>12 秒模拟演示。X 帖子为虚构示例，评分来自实际查询，已缩短等待时间。</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yaooop-tech/FilmPeek/actions/workflows/macos.yml"><img src="https://github.com/yaooop-tech/FilmPeek/actions/workflows/macos.yml/badge.svg" alt="macOS 构建与测试"></a>
-  <img src="https://img.shields.io/badge/macOS-14%2B-24262a" alt="macOS 14 或更新版本">
-  <img src="https://img.shields.io/badge/Swift-5.9%2B-F05138" alt="Swift 5.9 或更新版本">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-26734D" alt="MIT 代码许可"></a>
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">下载高清演示 · MP4 · 60 fps</a> ·
+  <a href="#在你的-mac-上安装">安装</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip">下载源码</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
-在网页上看到一部电影，选中片名后右键查询。也可以在任意应用**同时按下 Control 和 Option，再全部松开**，输入片名后回车。点评分行的任意位置，就能打开这部作品的原站页面。
+像视频里这样，选中帖子里的「盗梦空间」，右键点「影分快查」。点击豆瓣评分行的任意位置，就能打开电影详情页。演示中的一级右键菜单需要启用 Safari 签名扩展。只想手动打开详情时，可在「查询」里关掉自动弹窗。
 
-<table>
-  <tr>
-    <td align="center" width="50%"><strong>① 输入片名　② 选择版本</strong></td>
-    <td align="center" width="50%"><strong>③ 查看评分，点整行进入官网</strong></td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="docs/images/search.png" width="224" alt="片名输入框，右侧齿轮可进入设置"><br><br>
-      <img src="docs/images/choose.png" width="224" alt="按年份和类型选择同名作品">
-    </td>
-    <td align="center" valign="middle"><img src="docs/images/ratings.png" width="224" alt="包含中外片名、年份、时长、类型和四站图标分数的原生评分卡"></td>
-  </tr>
-</table>
-
-<sub>以上为应用原生界面截图。片名《海风放映室》和分数为演示数据。应用界面目前使用简体中文。</sub>
+**在其他应用里**，同时按下 Control 和 Option，再全部松开。输入电影或剧集名称，按回车即可。[安装与排错](docs/GUIDE.md) · [隐私](docs/PRIVACY.md)
 
 ## 在你的 Mac 上安装
 
@@ -70,6 +55,27 @@ bash script/build_and_run.sh --install
 | 收起浮卡 | 按 Esc 或点击外部。豆瓣小窗独立保留。只需评分时可在「查询」关掉自动详情 |
 | 恢复图标或改快捷键 | 点搜索框的齿轮或按 ⌘ 加逗号，进入「通用」。也可从「应用程序」重新打开影分快查 |
 
+<details>
+<summary>查看搜索框、同名作品选择和评分卡截图</summary>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><strong>① 输入片名　② 选择版本</strong></td>
+    <td align="center" width="50%"><strong>③ 查看评分，点整行进入官网</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="docs/images/search.png" width="224" alt="片名输入框，右侧齿轮可进入设置"><br><br>
+      <img src="docs/images/choose.png" width="224" alt="按年份和类型选择同名作品">
+    </td>
+    <td align="center" valign="middle"><img src="docs/images/ratings.png" width="224" alt="包含中外片名、年份、时长、类型和四站图标分数的原生评分卡"></td>
+  </tr>
+</table>
+
+<sub>这组应用截图使用虚构片名和示例分数。界面目前使用简体中文。</sub>
+
+</details>
+
 ### 分数怎么看
 
 | 来源 | 显示内容 |
@@ -91,6 +97,13 @@ bash script/build_and_run.sh --install
 - **轻量待机**　图标隐藏、全局快捷键可用且所有窗口关闭约 5 秒后，应用会释放界面和网页，保留一个等待事件的进程。最小化的豆瓣页面仍占内存。完全退出会停用快捷键。登录启动默认关闭。
 
 ## 适用范围与贡献
+
+<p align="center">
+  <a href="https://github.com/yaooop-tech/FilmPeek/actions/workflows/macos.yml"><img src="https://github.com/yaooop-tech/FilmPeek/actions/workflows/macos.yml/badge.svg" alt="macOS 构建与测试"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-24262a" alt="macOS 14 或更新版本">
+  <img src="https://img.shields.io/badge/Swift-5.9%2B-F05138" alt="Swift 5.9 或更新版本">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-26734D" alt="MIT 代码许可"></a>
+</p>
 
 本工具面向个人非商业查片。源码采用 [MIT 许可](LICENSE)。四站图标、商标、网站数据和接口各有使用条件，详见[第三方声明](THIRD_PARTY_NOTICES.md)。片名和编号部分来自 [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing)。Information courtesy of IMDb (https://www.imdb.com). Used with permission.
 

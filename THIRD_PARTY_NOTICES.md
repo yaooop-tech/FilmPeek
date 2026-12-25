@@ -27,6 +27,20 @@ The four PNGs and the corresponding marks visible in screenshots identify the li
 - **豆瓣、Rotten Tomatoes®、Metacritic** — 仅在用户查片时尝试读取公开条目。网页可读不代表授予数据许可。Rotten Tomatoes 对数据集成及标识使用设有[申请渠道](https://www.rottentomatoes.com/help_desk/licensing)。These are on-demand website lookups, with no guaranteed API or data license. Use only where permitted. Verification, rate limits or site changes can leave a score unavailable.
 - **MDBList** — [Optional API](https://docs.mdblist.com/). Use a key issued to you under the provider's terms. 请使用自己的密钥，不要把它放进代码、截图、日志或公开问题中。
 
-仓库和发布包不包含 IMDb 数据文件、查询历史、真实账户凭据或影评。演示截图使用虚构片名和示例数值。
+仓库和发布包不包含 IMDb 数据文件、查询历史、真实账户凭据或影评。搜索框、同名选择和评分卡的静态截图使用虚构片名和示例数值。
 
-No IMDb data files, lookup history, real account credentials or reviews are distributed. The example title and scores in the screenshots are fictional.
+No IMDb data files, lookup history, real account credentials or reviews are distributed. The static screenshots of search, title selection and the scorecard use a fictional title and illustrative scores.
+
+## 操作演示 · Demo video
+
+首页动画和高清 MP4 模拟了 Safari 中的鼠标操作、右键菜单和 X 信息流。账号、帖子与互动数据均为虚构。浮卡由 FilmPeek 的原生界面和一次《盗梦空间》的查询结果生成。片末展示[豆瓣电影的公开条目](https://movie.douban.com/subject/3541415/)。视频缩短了等待时间，实际评分和查询速度会变化。
+
+The README animation and MP4 simulate the pointer, Safari menu and X feed. Accounts, posts and engagement figures are fictional. FilmPeek’s native interface displays the results of a lookup for *Inception* (2010). The final shot shows the public Douban page linked above. Wait times are shortened. Ratings and response times may change.
+
+演示配图 · Photos from [Unsplash](https://unsplash.com/license)
+
+- [仰拍高楼 · Skyscrapers, Kevin Bessat](https://unsplash.com/photos/looking-up-at-modern-skyscrapers-against-a-cloudy-sky-30AkgRoTGX4)
+- [城市暮色 · City at dusk](https://unsplash.com/photos/a-view-of-a-city-street-at-dusk-lww-uB19HMY)
+- [街道夜景 · Night traffic, Wecko Helios](https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-at-night-MWWaXjpvptk)
+- [猫咪头像 · Tabby, Alicia Christin Gerald](https://unsplash.com/photos/a-fluffy-brown-tabby-cat-with-green-eyes-JHiTNeuqZVI)
+- [猫咪头像 · Tabby cat](https://unsplash.com/photos/tabby-cat-gmdJhvqa4Ho)
