@@ -1,5 +1,11 @@
 # 更新记录 · Changelog
 
+## [0.7.0 · Safari Beta 1](https://github.com/yaooop-tech/FilmPeek/releases/tag/v0.7.0-safari-beta.1)
+
+- 新增适用于 Apple 芯片和 Intel 的 DMG，内含 Safari 一级右键扩展及中英文安装指南。应用和扩展版本仍是 0.7.0（构建 9）。
+- 仅供测试，未公证。完全退出 Safari 后需重新允许未签名扩展。[启用方法](docs/SAFARI-BETA.md)
+- The universal DMG includes the Safari context menu extension and bilingual instructions. Both bundles remain at 0.7.0 (build 9). This test package is not notarized. [Allow unsigned extensions again after Safari quits](docs/SAFARI-BETA.md#english).
+
 ## [0.7.0](https://github.com/yaooop-tech/FilmPeek/releases/tag/v0.7.0) · 首次开源 / First public release
 
 - 输入片名、选中网页文字，或用系统服务查询。默认全局快捷键为同时按下并松开 ⌃⌥。

@@ -16,19 +16,30 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">Download HD demo · MP4 · 60 fps</a> ·
-  <a href="#build-and-install">Install</a> ·
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip">Download source</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0-safari-beta.1/FilmPeek-0.7.0-Safari-Beta.1-Universal.dmg"><b>Download Safari beta DMG</b></a> ·
+  <a href="docs/SAFARI-BETA.md#english">Enable the menu</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">HD demo</a> ·
   <a href="README.md">简体中文</a>
 </p>
 
-In the demo, the cursor selects 盗梦空间 (*Inception*) in a post on X and opens FilmPeek from Safari’s context menu. Clicking anywhere on the Douban row opens the film page. The menu shown requires the signed Safari extension. To open details only on click, turn off the automatic Douban window in 查询.
-
-**From any app**, press Control and Option together, release both, type a movie or TV title and press Return. The interface is in Simplified Chinese. [Setup and troubleshooting](docs/GUIDE.md) · [Privacy](docs/PRIVACY.md)
+Select 盗梦空间 (*Inception*) in a post on X and choose **影分快查** from Safari’s context menu. Click anywhere on the Douban row to visit the film page. In any app, press **Control and Option** together, release both, type a title and press Return. The interface is in Simplified Chinese.
 
 ## Build and install
 
-This is a **source release** for macOS 14+ with recent Apple Command Line Tools or Xcode. No API key is required. The basic build supports the global shortcut and macOS Services without a developer identity.
+The [Safari beta](https://github.com/yaooop-tech/FilmPeek/releases/tag/v0.7.0-safari-beta.1) runs on macOS 14+ with Safari 17+, on Apple silicon and Intel. No developer tools are required. This beta has no Developer ID signature or Apple notarization. macOS may block the first launch. [Verify the download](docs/SAFARI-BETA.md#verify-the-download) and review the [safety notes](docs/SAFARI-BETA.md#english) before opening it.
+
+1. Open the DMG, drag **影分快查** into Applications, eject the disk and launch the app once from Applications. If your development-signed copy already has a working Safari menu, you can keep it.
+2. In Safari → Settings → Advanced, enable **Show features for web developers**. Under Developer, enable **Allow unsigned extensions**.
+3. In Extensions, check **影分快查**. Select a title on a regular web page and right-click the selection.
+
+**Safari resets “Allow unsigned extensions” each time you quit.** This setting affects all of Safari. Turn it off after testing. The global shortcut and Services → 查看影视评分 work with this setting off.
+
+[Beta setup and troubleshooting](docs/SAFARI-BETA.md#english) · [General guide](docs/GUIDE.md#english) · [Privacy](docs/PRIVACY.md#english)
+
+<details>
+<summary>Build v0.7.0 from source</summary>
+
+Use recent Apple Command Line Tools or Xcode. The source script handles extension signing separately from the beta DMG.
 
 1. If you don't already have the tools, run `xcode-select --install` in Terminal and finish Apple's installer.
 2. In a directory without an existing FilmPeek-0.7.0 folder, run the following. The script builds locally, installs to Applications, and opens 影分快查.
@@ -41,7 +52,9 @@ bash script/build_and_run.sh --install
 
 Alternatively, [download and extract the source ZIP](https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip). Type `cd ` in Terminal, drag the extracted folder into the window, press Return and run `bash script/build_and_run.sh --install`. You do not need to turn off Gatekeeper.
 
-> **Safari’s top-level menu is optional.** The script bundles a Safari extension when it finds a usable Apple Development signing identity. Open the gear → 查询 → 打开 Safari 扩展设置, then enable 影分快查 in Safari. Without that extension, select a title and use the macOS Services menu → 查看影视评分 wherever text services are supported. [Build options and help](docs/GUIDE.md)
+> **Building the Safari extension from source**  The script bundles a Safari extension when it finds a usable Apple Development signing identity. Open the gear → 查询 → 打开 Safari 扩展设置, then enable 影分快查 in Safari. Without that extension, select a title and use the macOS Services menu → 查看影视评分 wherever text services are supported. [Build options and help](docs/GUIDE.md)
+
+</details>
 
 ## Use FilmPeek
 

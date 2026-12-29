@@ -16,19 +16,30 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">下载高清演示 · MP4 · 60 fps</a> ·
-  <a href="#在你的-mac-上安装">安装</a> ·
-  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip">下载源码</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0-safari-beta.1/FilmPeek-0.7.0-Safari-Beta.1-Universal.dmg"><b>下载 Safari 测试版 DMG</b></a> ·
+  <a href="docs/SAFARI-BETA.md">启用右键菜单</a> ·
+  <a href="https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-X-Safari-60fps.mp4">高清演示</a> ·
   <a href="README.en.md">English</a>
 </p>
 
-像视频里这样，选中帖子里的「盗梦空间」，右键点「影分快查」。点击豆瓣评分行的任意位置，就能打开电影详情页。演示中的一级右键菜单需要启用 Safari 签名扩展。只想手动打开详情时，可在「查询」里关掉自动弹窗。
-
-**在其他应用里**，同时按下 Control 和 Option，再全部松开。输入电影或剧集名称，按回车即可。[安装与排错](docs/GUIDE.md) · [隐私](docs/PRIVACY.md)
+选中帖子里的「盗梦空间」，右键点「影分快查」。点击豆瓣评分行的任意位置，就能打开电影详情页。也可以在任意应用里同时按下 **Control 和 Option**，全部松开后输入片名并回车。
 
 ## 在你的 Mac 上安装
 
-本次发布提供**源码**。需要 macOS 14 或更新系统，以及近版 Apple 命令行工具或 Xcode。没有开发证书也能使用键盘查询和系统服务。首次编译需要一点时间。
+**[Safari 测试版](https://github.com/yaooop-tech/FilmPeek/releases/tag/v0.7.0-safari-beta.1)** 适用于 macOS 14+、Safari 17+，支持 Apple 芯片和 Intel，无需编译。测试版没有 Developer ID 签名，未经 Apple 公证。首次打开可能被 macOS 拦截。请先[核对下载并阅读安全提示](docs/SAFARI-BETA.md#核对下载)。
+
+1. 打开 DMG，拖动「影分快查」到「应用程序」，推出安装盘，再从「应用程序」打开一次。已安装开发签名版且右键可用的用户可以保留原版。
+2. 在 Safari「设置 → 高级」勾选「显示网页开发者功能」，再到「开发者」勾选「允许未签名的扩展」。
+3. 在「扩展」勾选「影分快查」。在普通网页选中片名并右键试用。
+
+**完全退出 Safari 后，需重新允许未签名扩展。** 此测试开关对整个 Safari 生效，测试结束后请关闭。不启用也能用快捷键或「右键 → 服务 → 查看影视评分」。
+
+[中英文安装与排错](docs/SAFARI-BETA.md) · [通用使用指南](docs/GUIDE.md) · [隐私与权限](docs/PRIVACY.md)
+
+<details>
+<summary>从 v0.7.0 源码自行编译</summary>
+
+需要近期 Apple 命令行工具或 Xcode。源码脚本和上方 DMG 的扩展打包方式不同。
 
 1. 打开「终端」。如果没装过开发工具，运行 `xcode-select --install`，按系统提示完成安装。已有工具可跳过。
 2. 复制以下命令。它会下载固定版本，在本机编译并打开「应用程序」里的影分快查。已有同名项目目录时请换个空目录操作。
@@ -41,7 +52,9 @@ bash script/build_and_run.sh --install
 
 也可以[下载源码 ZIP](https://github.com/yaooop-tech/FilmPeek/releases/download/v0.7.0/FilmPeek-0.7.0-source.zip)并解压。在终端输入 `cd `（保留空格），把解压后的文件夹拖进去，回车后运行 `bash script/build_and_run.sh --install`。整个过程无需把密钥交给项目，也无需关闭系统安全保护。
 
-> **Safari 一级右键入口有额外条件。** 脚本找到可用的 Apple Development 签名身份时才会打包 Safari 扩展。打开「影分快查 → 齿轮 → 查询 → 打开 Safari 扩展设置」并启用。没有扩展时，在支持选区的页面用「右键 → 服务 → 查看影视评分」。[查看两种构建方式](docs/GUIDE.md)
+> **从源码构建 Safari 扩展。** 脚本找到可用的 Apple Development 签名身份时才会打包 Safari 扩展。打开「影分快查 → 齿轮 → 查询 → 打开 Safari 扩展设置」并启用。没有扩展时，在支持选区的页面用「右键 → 服务 → 查看影视评分」。[查看两种构建方式](docs/GUIDE.md)
+
+</details>
 
 ## 第一次使用
 
